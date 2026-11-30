@@ -1,16 +1,18 @@
 # Amazon Product Experience Analysis
 
-A cross-functional product analysis that combines Amazon customer reviews, return data, and listing evaluations to identify opportunities for improving customer satisfaction, reducing return rates, and enhancing product quality.
+An independent research project focused on understanding customer feedback, identifying product issues, and finding ways to improve the customer experience.
+
+I brought together Amazon customer reviews, return data, and product listing evaluations to get a better understanding of how our products were performing. I developed a consistent process for reviewing each product, looking for common customer concerns, and sharing recommendations with company leadership.
 
 > Due to company confidentiality, the report included in this repository has been intentionally blurred. This repository focuses on the research methodology, analytical process, and business decisions behind the project.
 
 ## Why I Started This Project
 
-While working in customer service, I noticed during a team meeting that several of our products had fallen below a 4-star rating on Amazon. Since our company prides itself on creating quality mobility products, I wanted to understand why customers were dissatisfied.
+While working in customer service, I noticed during a team meeting that several of our products had fallen below a 4-star rating on Amazon. Since our company takes pride in creating quality mobility products, I wanted to understand what was causing customers to leave lower ratings.
 
-I started by reading the reviews for those products one by one. As I learned more, I realized that customer ratings only told part of the story. I expanded the project to include return rates, Amazon listing evaluations, and our best-selling products to better understand the overall customer experience.
+I started by reading the reviews for those products one by one. As I learned more, I realized that customer ratings only told part of the story. I wanted to get a better understanding of what was happening, so I expanded my research to include return rates, Amazon listing evaluations, and our best-selling products.
 
-This project was completely self-initiated. As I shared my findings with my supervisor and the CEO, the project continued to grow, and I was later given additional products to investigate. What began as a review of a few Amazon listings eventually became a repeatable process for identifying customer pain points and recommending improvements across multiple departments.
+This project started entirely on my own initiative. After presenting my initial findings to my manager, he shared my work with the CEO. They met to discuss how they wanted the project to expand, and my manager then brought those expectations back to me. I continued my research, taking the project beyond the original products I had set out to investigate.
 
 ## Business Problem
 
