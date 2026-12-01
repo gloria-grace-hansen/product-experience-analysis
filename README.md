@@ -130,3 +130,9 @@ The original report contains company information that cannot be publicly shared,
 To respect company confidentiality, the report has been included in this repository with the inside pages blurred. The cover page remains visible, while the remaining pages demonstrate the structure and organization of the original report without exposing confidential information.
 
 This repository is intended to showcase my research process, analytical approach, and ability to turn customer feedback into organized findings and actionable recommendations.
+
+## Repository Structure
+
+* **report/**
+
+  * Amazon_Return_Product_Analysis_Blurred.pdf
